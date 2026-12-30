@@ -16,16 +16,16 @@
   <a href="https://getopenscreen.com/zh-tw/">繁體中文</a>
 </p>
 
-<p align="center"><strong>আপনার AI agent-কে এক লাইনে বলেই ডেমো ভিডিও বানিয়ে ফেলুন:</strong></p>
+<p align="center"><strong>আপনার AI agent-এ এক লাইন লিখেই ডেমো ভিডিও বানান:</strong></p>
 
 ```text
 Install the OpenScreen demo skill with `npx skills add getopenscreen/openscreen --skill openscreen-demo -y`, then follow it to make a demo video of this feature.
 ```
 
-<p align="center"><strong>স্ক্রিন রেকর্ড করে প্রফেশনাল প্রোডাক্ট ডেমো ও ওয়াকথ্রু ভিডিও বানানোর জন্য ফ্রি, ওপেন-সোর্স ডেস্কটপ অ্যাপ।</strong></p>
+<p align="center"><strong>স্ক্রিন রেকর্ড করে ঝকঝকে প্রোডাক্ট ডেমো ও টিউটোরিয়াল ভিডিও বানানোর ফ্রি, ওপেন-সোর্স ডেস্কটপ অ্যাপ।</strong></p>
 
 <p align="center">
-  <img src="../assets/demo.gif" alt="OpenScreen-এ রেকর্ডিং এডিট করা: এক ক্লিকে পুরো ভিডিওর স্টাইল বদলানো, ট্রান্সক্রিপ্ট থেকে একটি বাক্য মুছলে ভিডিও থেকেও সেটি কাটা পড়ে, এবং এডিটরের এজেন্ট প্রতিটি ক্লিকে জুম যোগ করে" width="100%" />
+  <img src="../assets/demo.gif" alt="OpenScreen-এ রেকর্ডিং এডিট করা: এক ক্লিকে পুরো ভিডিওর স্টাইল বদলানো, ট্রান্সক্রিপ্ট থেকে একটি বাক্য মুছলে ভিডিও থেকেও সেটি কাটা পড়ে, আর এডিটরের এজেন্ট প্রতিটি ক্লিকে জুম যোগ করে" width="100%" />
 </p>
 
 <p align="center">
@@ -43,34 +43,34 @@ Install the OpenScreen demo skill with `npx skills add getopenscreen/openscreen 
 </p>
 
 > [!NOTE]
-> **এটি OpenScreen-এর চলমান সংস্করণ।** [Siddharth Vaddem](https://github.com/siddharthvaddem) মূল প্রজেক্টটি তৈরি করেছিলেন এবং v1.5.0-এর পর [মূল রিপোজিটরিটি আর্কাইভ](https://github.com/siddharthvaddem/openscreen) করেন। তাঁর অনুমতি নিয়েই একই নাম এবং একই MIT লাইসেন্সে ডেভেলপমেন্ট এখানে চালিয়ে নেওয়া হচ্ছে।
+> **এটি OpenScreen-এরই নতুন রিপোজিটরি।** [Siddharth Vaddem](https://github.com/siddharthvaddem) মূল প্রজেক্টটি বানিয়েছিলেন এবং v1.5.0-এর পর [আগের রিপোটি আর্কাইভ](https://github.com/siddharthvaddem/openscreen) করেন। তাঁর অনুমতি নিয়েই একই নামে ও একই MIT লাইসেন্সে কাজটা এখানে চলছে।
 
-একটি সাধারণ স্ক্রিন রেকর্ডিং দিন, আর বের করে নিন সরাসরি পোস্ট করার উপযোগী ভিডিও—X, Reddit, YouTube, ডক্স পেজ বা ল্যান্ডিং পেজের জন্য। এই ক্যাটাগরিটা Screen Studio তৈরি করেছিল; OpenScreen হলো এর ওপেন-সোর্স উদ্যোগ, কোনো ক্লোন নয়।
+সাধারণ একটা স্ক্রিন রেকর্ডিং দিন, আর বের করুন সরাসরি পোস্ট করার মতো ভিডিও (X, Reddit, YouTube, ডক্স পেজ বা ল্যান্ডিং পেজের জন্য)। এই ধরনের অ্যাপ জনপ্রিয় করেছে Screen Studio; OpenScreen হলো সেই ক্যাটাগরির ওপেন-সোর্স বিকল্প, ক্লোন নয়।
 
-ব্যক্তিগত ও বাণিজ্যিক—দুই কাজেই **১০০% ফ্রি**। কোনো পেওয়াল বা লুকানো ফিচার নেই।
+ব্যক্তিগত বা বাণিজ্যিক, সব কাজেই **১০০% ফ্রি**। কোনো পেওয়াল নেই।
 
-**প্রজেক্টের অবস্থা।** OpenScreen এখনো অ্যাক্টিভ ডেভেলপমেন্টে আছে—তাই কিছু ছোটখাটো বাগ বা মাঝে মাঝে ব্রেকিং চেঞ্জ (যেমন `.openscreen` প্রজেক্ট ফরম্যাট বা CLI-তে) হতে পারে। কোনো সমস্যা পেলে [issue খুলুন](https://github.com/getopenscreen/openscreen/issues)।
+**বর্তমান অবস্থা।** OpenScreen এখনো অ্যাক্টিভ ডেভেলপমেন্টে আছে। মাঝে মাঝে ছোটখাটো বাগ বা ব্রেকিং চেঞ্জ (যেমন `.openscreen` ফরম্যাট বা CLI-তে) চোখে পড়তে পারে। কিছু ভাঙলে বা সমস্যা পেলে [issue খুলুন](https://github.com/getopenscreen/openscreen/issues)।
 
-## মূল ফিচারসমূহ
-- নির্দিষ্ট একটি উইন্ডো অথবা পুরো স্ক্রিন রেকর্ড করুন।
-- মাইক্রোফোন এবং সিস্টেম অডিও রেকর্ড করুন।
-- Webcam ওভারলে (picture-in-picture), ৮টি স্ন্যাপ পজিশন, কাস্টম roundness, mirroring এবং shape অপশন।
-- অটো বা ম্যানুয়াল জুম—depth, duration, easing এবং নিখুঁত পজিশন নিয়ন্ত্রণসহ; auto-zoom আপনার কাজের সাথে সাথে কার্সরকে অনুসরণ করে।
-- কাস্টম কার্সর সাইজ, smoothing এবং ক্লিক ইফেক্ট—রেকর্ডিংয়ের পরেও পাথ স্মুথ করা যায়।
-- ভয়েসওভারের জন্য অটোমেটিক ক্যাপশন—কোনো আপলোড ছাড়াই ডিভাইসের ভেতরেই (অফলাইনেও) ট্রান্সক্রাইব হয়; এডিটেবল ট্রান্সক্রিপ্ট থেকে সরাসরি ভিডিও কাট করা যায় এবং চাইলে সাবটাইটেল অনুবাদও করা যায়।
-- AI এডিটিং অ্যাসিস্ট্যান্ট: চ্যাটে বলে দিলেই টাইমলাইনে কাট, জুম, স্পিড র‍্যাম্প, অ্যানোটেশন ও ক্যামেরা ফ্রেমিং প্রয়োগ হয়। নিজের API key ব্যবহার করুন (Claude, OpenAI, Gemini, Mistral, OpenRouter, MiniMax অথবা যেকোনো OpenAI-compatible endpoint); ডিফল্টভাবে কিছু চালু থাকে না।
-- ওয়ালপেপার, সলিড কালার, গ্র্যাডিয়েন্ট অথবা নিজের ব্যাকগ্রাউন্ড ছবি।
+## মূল ফিচার
+- নির্দিষ্ট একটা উইন্ডো বা পুরো স্ক্রিন রেকর্ড করুন।
+- মাইক্রোফোন ও সিস্টেম অডিও রেকর্ড করুন।
+- Webcam ওভারলে (picture-in-picture): ৮টি স্ন্যাপ পজিশন, কাস্টম roundness, mirroring এবং shape অপশন।
+- অটো বা ম্যানুয়াল জুম: depth, duration, easing ও পজিশন ঠিক করা যায়। Auto-zoom আপনার কাজের সাথে সাথে কার্সর ফলো করে।
+- কাস্টম কার্সর সাইজ, smoothing ও ক্লিক ইফেক্ট। রেকর্ডিং শেষেও কার্সরের পাথ স্মুথ করা যায়।
+- ভয়েসওভারের জন্য অটোমেটিক ক্যাপশন: কোনো আপলোড ছাড়াই ডিভাইসে (অফলাইনেও) ট্রান্সক্রাইব হয়। ট্রান্সক্রিপ্ট থেকে লাইন কাটলে ভিডিও থেকেও কেটে যায়, আর চাইলে সাবটাইটেল অনুবাদও করতে পারবেন।
+- AI এডিটিং অ্যাসিস্ট্যান্ট: চ্যাটে বলে দিলেই টাইমলাইনে কাট, জুম, স্পিড র‍্যাম্প, অ্যানোটেশন ও ক্যামেরা ফ্রেমিং হয়ে যায়। নিজের API key ব্যবহার করতে হবে (Claude, OpenAI, Gemini, Mistral, OpenRouter, MiniMax বা যেকোনো OpenAI-compatible endpoint)। ডিফল্টভাবে কিছু চালু থাকে না।
+- ওয়ালপেপার, সলিড কালার, গ্র্যাডিয়েন্ট বা নিজের ব্যাকগ্রাউন্ড ছবি।
 - Motion blur।
-- টাইমলাইনে crop, trim এবং আলাদা আলাদা সেগমেন্টে speed কন্ট্রোল।
-- টেক্সট, তীর (arrow) ও ইমেজ অ্যানোটেশন, সাথে টেক্সট অ্যানিমেশন প্রিসেট।
-- সহজে ট্রিম করার জন্য টাইমলাইন স্ন্যাপিং গাইড এবং অডিও ওয়েভফর্ম।
-- কাস্টমাইজযোগ্য কিবোর্ড শর্টকাট।
-- বিভিন্ন aspect ratio ও resolution-এ MP4 বা GIF এক্সপোর্ট—GPU-তে রেন্ডার ও এনকোড হয় (macOS-এ Metal, Windows-এ D3D11, Linux-এ Vulkan), সাথে অটোমেটিক CPU fallback।
-- সমর্থিত অ্যাপ ভাষা: Arabic, Czech, English, Spanish, French, German, Italian, Japanese, Korean, Dutch, Persian, Polish, Portuguese (Brazil), Russian, Turkish, Vietnamese, Simplified Chinese এবং Traditional Chinese।
+- টাইমলাইনে crop, trim এবং প্রতি সেগমেন্টে আলাদা speed কন্ট্রোল।
+- টেক্সট, অ্যারো ও ইমেজ অ্যানোটেশন, সাথে টেক্সট অ্যানিমেশন প্রিসেট।
+- সহজে ট্রিম করার জন্য টাইমলাইন স্ন্যাপিং গাইড ও অডিও ওয়েভফর্ম।
+- কাস্টম কিবোর্ড শর্টকাট।
+- নানা aspect ratio ও resolution-এ MP4 বা GIF এক্সপোর্ট। GPU-তে রেন্ডার ও এনকোড হয় (macOS-এ Metal, Windows-এ D3D11, Linux-এ Vulkan), আর দরকার হলে নিজেই CPU fallback-এ চলে যায়।
+- অ্যাপের ভাষা: Arabic, Czech, English, Spanish, French, German, Italian, Japanese, Korean, Dutch, Persian, Polish, Portuguese (Brazil), Russian, Turkish, Vietnamese, Simplified Chinese এবং Traditional Chinese।
 
 ## Command-line interface (headless)
 
-স্ক্রিপ্ট, CI এবং AI coding agent-এর জন্য OpenScreen-এ একটি CLI দেওয়া আছে: কোনো উইন্ডো খোলা ছাড়াই (headless) স্ক্রিন রেকর্ড করুন, প্রোগ্রামেটিকভাবে `.openscreen` প্রজেক্ট JSON এডিট করুন (জুম, অ্যানোটেশন, ট্রিম), এবং সম্পূর্ণ এক্সপোর্ট পাইপলাইনে MP4/GIF রেন্ডার করুন—`--json` দিলে NDJSON আউটপুট পাবেন।
+স্ক্রিপ্ট, CI বা AI coding agent-এর জন্য OpenScreen-এর একটি CLI আছে। কোনো উইন্ডো খোলা ছাড়াই স্ক্রিন রেকর্ড করুন, স্ক্রিপ্ট দিয়ে `.openscreen` প্রজেক্ট JSON এডিট করুন (জুম, অ্যানোটেশন, ট্রিম), আর পুরো এক্সপোর্ট পাইপলাইনে MP4/GIF রেন্ডার করুন। `--json` দিলে আউটপুট পাবেন NDJSON ফরম্যাটে।
 
 ```bash
 openscreen record --duration 20 --project demo.openscreen --json
@@ -79,35 +79,35 @@ openscreen export demo.openscreen -o demo.mp4 --json
 
 বিস্তারিত দেখুন [CLI reference](https://getopenscreen.com/docs/cli/) পেজে।
 
-### আপনার AI agent দিয়েই ফিচারের ডেমো ভিডিও বানিয়ে নিন
+### AI agent দিয়েই ফিচারের ডেমো ভিডিও বানিয়ে নিন
 
-আপনার AI agent-এ (Claude Code, Codex, Cursor…) নিচের লাইনটি পেস্ট করুন:
+আপনার AI agent-এ (Claude Code, Codex, Cursor…) এই লাইনটা পেস্ট করুন:
 
 ```text
 Install the OpenScreen demo skill with `npx skills add getopenscreen/openscreen --skill openscreen-demo -y`, then follow it to add a video of this change to the PR.
 ```
 
-স্কিলটি সবকিছু সেটআপ করে দেবে: না থাকলে আপনার অনুমতি নিয়ে OpenScreen ইনস্টল করবে, MCP server কানেক্ট করবে, তারপর নতুন সেশন খুলে *"continue the OpenScreen demo"* বলতে বলবে—একমাত্র এই ধাপটিই এজেন্ট নিজে করতে পারে না। Claude Code-এ নিজে করতে চাইলে নিচের দুটি কমান্ড চালান, যেখানে `<executable>` হলো আপনার সিস্টেমে অ্যাপটির executable পাথ ([কোথায় পাবেন দেখুন](https://getopenscreen.com/docs/cli/#running-the-cli)):
+স্কিলটি নিজেই সেটআপ করে দেবে: অ্যাপ না থাকলে আপনার অনুমতি নিয়ে ইনস্টল করবে, MCP server কানেক্ট করবে, তারপর নতুন সেশন খুলে *"continue the OpenScreen demo"* বলতে বলবে। এই একটা কাজই এজেন্ট নিজে করতে পারে না। Claude Code-এ হাতে করতে চাইলে নিচের দুটি কমান্ড চালান, যেখানে `<executable>` হলো আপনার পিসিতে অ্যাপের executable পাথ ([কোথায় পাবেন দেখুন](https://getopenscreen.com/docs/cli/#running-the-cli)):
 
 ```bash
 claude mcp add openscreen -- "<executable>" mcp
 npx skills add getopenscreen/openscreen --skill openscreen-demo
 ```
 
-এরপর শুধু বলুন: *"Add a video of this change to the PR."* এজেন্ট নিজেই স্টোরিবোর্ড প্ল্যান করবে, অ্যাপটি রেকর্ড করবে, OpenScreen-এর নিজস্ব এডিটিং টুল দিয়ে এডিট করবে, MP4 এক্সপোর্ট করবে, ফ্রেম বাই ফ্রেম চেক করবে এবং pull request-এ যুক্ত করে দেবে—যেখানে রিভিউয়াররা সরাসরি ভিডিওটি দেখতে পারবেন। আর লঞ্চ ডেমো বানাতে বললে X-এর জন্য পোস্ট ড্রাফট করবে, তবে আপনি হ্যাঁ না বলা পর্যন্ত পাবলিশ করবে না। Codex ও অন্যান্য ক্লায়েন্টের জন্য দেখুন [AI editing](https://getopenscreen.com/docs/ai-editing/#letting-an-agent-make-the-whole-video) পেজ।
+এরপর শুধু বলুন: *"Add a video of this change to the PR."* এজেন্ট স্টোরিবোর্ড সাজাবে, অ্যাপ রেকর্ড করবে, OpenScreen-এর এডিটিং টুল দিয়ে এডিট করবে, MP4 এক্সপোর্ট করবে, ফ্রেম বাই ফ্রেম চেক করে pull request-এ জুড়ে দেবে। রিভিউয়াররা ওখানেই ভিডিওটা দেখতে পারবেন। লঞ্চ ডেমো চাইলে X-এর জন্য পোস্টও লিখে দেবে, তবে আপনি না বললে পাবলিশ করবে না। Codex ও অন্য ক্লায়েন্টের জন্য দেখুন [AI editing](https://getopenscreen.com/docs/ai-editing/#letting-an-agent-make-the-whole-video) পেজ।
 
 ## ইনস্টলেশন
 
-নিচে প্রতিটি প্ল্যাটফর্মের জন্য রেকমেন্ডেড উপায় দেওয়া আছে। Windows-এ সেটি হলো Microsoft Store; বাকি প্ল্যাটফর্মে [GitHub Releases](https://github.com/getopenscreen/openscreen/releases) পেজের ইনস্টলার।
+নিচে প্রতিটি অপারেটিং সিস্টেমের জন্য রেকমেন্ডেড উপায় দেওয়া আছে। Windows-এ Microsoft Store থেকে নেওয়াই ভালো; বাকিগুলোতে [GitHub Releases](https://github.com/getopenscreen/openscreen/releases) থেকে ইনস্টলার।
 
 ### সিস্টেম রিকোয়ারমেন্ট
 
-- **Windows**: ন্যূনতম Windows 10 সংস্করণ 1903+ (build 18362), Intel 8th Gen / AMD Ryzen 2000 সিরিজ বা নতুন; রেকমেন্ডেড Windows 11 এবং Intel 12th Gen / Ryzen 4000 সিরিজ বা নতুন
-- **macOS**: 13 (Ventura) বা পরবর্তী সংস্করণ — ক্যাপচারের জন্য ScreenCaptureKit-এ এটি প্রয়োজন
-- **Linux**: native X11 ক্যাপচারের জন্য কোনো ScreenCast portal লাগে না; Wayland ক্যাপচারের জন্য `xdg-desktop-portal` ও PipeWire, এবং সিস্টেম অডিওর জন্য PipeWire প্রয়োজন; এগুলো না থাকলেও browser-capture fallback দিয়ে রেকর্ডিং চলবে, তবে ফিচার কিছুটা কম থাকবে ([প্ল্যাটফর্মের পার্থক্য](#platform-differences) দেখুন)
-- **RAM**: ন্যূনতম 8 GB, রেকমেন্ডেড 16 GB
+- **Windows**: ন্যূনতম Windows 10 সংস্করণ 1903+ (build 18362), Intel 8th Gen / AMD Ryzen 2000 বা নতুন। ভালো পারফরম্যান্সের জন্য Windows 11 এবং Intel 12th Gen / Ryzen 4000 বা নতুন।
+- **macOS**: 13 (Ventura) বা নতুন (ক্যাপচারের জন্য ScreenCaptureKit-এ এটা লাগে)।
+- **Linux**: native X11 ক্যাপচারে ScreenCast portal লাগে না। Wayland ক্যাপচারের জন্য `xdg-desktop-portal` ও PipeWire, আর সিস্টেম অডিওর জন্য PipeWire লাগবে। এগুলো না থাকলে browser-capture fallback-এ রেকর্ড হবে, তবে কিছু ফিচার কম পাবেন ([প্ল্যাটফর্মের পার্থক্য](#platform-differences) দেখুন)।
+- **RAM**: কমপক্ষে 8 GB (16 GB হলে ভালো)।
 
-পুরোনো ইন্টিগ্রেটেড গ্রাফিক্সসহ সম্পূর্ণ টেবিল দেখুন [system requirements](https://getopenscreen.com/docs/installation#system-requirements) পেজে।
+পুরোনো ইন্টিগ্রেটেড গ্রাফিক্সসহ পুরো তালিকা দেখুন [system requirements](https://getopenscreen.com/docs/installation#system-requirements) পেজে।
 
 ### macOS
 
@@ -117,22 +117,22 @@ npx skills add getopenscreen/openscreen --skill openscreen-demo
 brew install --cask openscreen
 ```
 
-অথবা [Releases page](https://github.com/getopenscreen/openscreen/releases) থেকে সরাসরি `.dmg` ইনস্টলার ডাউনলোড করে Applications ফোল্ডারে ড্র্যাগ করুন। 1.9.0 থেকে সব বিল্ড Developer ID সার্টিফিকেট দিয়ে সাইন করা এবং Apple-এর মাধ্যমে notarized, তাই Gatekeeper ব্লক করে না এবং কোনো টার্মিনাল কমান্ড লাগে না।
+অথবা [Releases page](https://github.com/getopenscreen/openscreen/releases) থেকে `.dmg` ডাউনলোড করে Applications ফোল্ডারে ড্র্যাগ করুন। 1.9.0 থেকে সব বিল্ড Developer ID সার্টিফিকেট দিয়ে সাইন ও Apple notarized। তাই Gatekeeper আটকায় না, টার্মিনালেও কিছু চালাতে হয় না।
 
-প্রথমবার ওপেন করার পর **System Settings > Privacy & Security**-তে গিয়ে OpenScreen-এর জন্য দুটি পারমিশন দিন: **Screen Recording** এবং **Accessibility**। দুটি চালু না করলে রেকর্ডিং শুরু হবে না।
-
-> [!NOTE]
-> **macOS 15 এবং তার পরের ভার্সনে মাঝে মাঝে আবার screen-recording পারমিশন চায়?** এটি macOS নিজেই সব থার্ড-পার্টি স্ক্রিন রেকর্ডারের ক্ষেত্রে করে—আপনার ইনস্টল বা আপডেটে কোনো সমস্যা হয়েছে এমন নয়। চাইলে আবার অনুমতি দিয়ে দিন।
+প্রথমবার চালানোর পর **System Settings > Privacy & Security**-তে গিয়ে OpenScreen-কে দুটি পারমিশন দিন: **Screen Recording** এবং **Accessibility**। এগুলো ছাড়া রেকর্ডিং শুরু হবে না।
 
 > [!NOTE]
-> **1.9.0-এর আগের ভার্সন থেকে আপগ্রেড করছেন?** আগের বিল্ডগুলোতে Developer ID সার্টিফিকেট ছিল না, আর macOS পারমিশনগুলো অ্যাপের সিগনেচারের সাথে মিলিয়ে রাখে—তাই আগের পারমিশন নতুন বিল্ডে কাজ করে না। অনুমতি দেওয়ার পরও রেকর্ড না হলে **System Settings > Privacy & Security** থেকে (Screen Recording এবং Accessibility—দুই জায়গা থেকেই) পুরোনো OpenScreen এন্ট্রিগুলো মুছে দিন, তারপর অ্যাপটি আবার চালু করে অনুমতি দিন।
+> **macOS 15 বা পরের ভার্সনে মাঝে মাঝে আবার screen-recording পারমিশন চায়?** macOS নিজেই সব থার্ড-পার্টি স্ক্রিন রেকর্ডারের কাছে এটা আবার চায়। ইনস্টল বা আপডেটে কোনো সমস্যা হয়নি; চাইলে আবার দিয়ে দিন।
 
 > [!NOTE]
-> **কোন উইন্ডো রেকর্ড করবেন বাছাই করার সাথে সাথে বা কাউন্টডাউন শুরু হলেই OpenScreen বন্ধ হয়ে যায়?** সাধারণত এমন কোনো ইউটিলিটি অ্যাপের কারণে হয় যা শেষ উইন্ডো বন্ধ হলেই অ্যাপ কুইট করে দেয়—যেমন [Vorssaint](https://github.com/vorssaint/vorssaint-utils)-এর **Quit on close** অপশন। এটি OpenScreen-এর ফ্লোটিং রেকর্ডিং বারকে মূল উইন্ডো হিসেবে ধরে না, তাই বার লুকালে বা সোর্স উইন্ডো বন্ধ হলেই OpenScreen বন্ধ করে দেয়। ওই ইউটিলিটির exception লিস্টে OpenScreen যোগ করুন অথবা অপশনটি বন্ধ করুন। কোন অ্যাপ OpenScreen বন্ধ করতে বলেছে তা চেক করার উপায় দেখুন [FAQ](https://getopenscreen.com/docs/faq#why-does-openscreen-quit-on-macos-when-i-choose-what-to-record) পেজে।
+> **1.9.0-এর আগের ভার্সন থেকে আপগ্রেড করছেন?** পুরোনো বিল্ডগুলো Developer ID দিয়ে সাইন করা ছিল না। macOS পারমিশনগুলো সিগনেচারের সাথে মিলিয়ে রাখে বলে আগের অনুমতি নতুন বিল্ডে কাজ করে না। অনুমতি দেওয়ার পরও রেকর্ড না হলে **System Settings > Privacy & Security** (Screen Recording ও Accessibility দুটো থেকেই) পুরোনো OpenScreen এন্ট্রিগুলো মুছে দিন, তারপর অ্যাপ আবার খুলে নতুন করে অনুমতি দিন।
+
+> [!NOTE]
+> **রেকর্ড করার উইন্ডো বাছাই করার পরই বা কাউন্টডাউন শুরু হলে OpenScreen বন্ধ হয়ে যায়?** সাধারণত এমন কোনো ইউটিলিটি অ্যাপের কারণে এটা হয়, যেটা শেষ উইন্ডো বন্ধ হলেই অ্যাপ কুইট করে দেয় (যেমন [Vorssaint](https://github.com/vorssaint/vorssaint-utils)-এর **Quit on close** অপশন)। ওটা OpenScreen-এর ফ্লোটিং রেকর্ডিং বারকে উইন্ডো হিসেবে গোনে না, তাই বার লুকালে বা সোর্স উইন্ডো বন্ধ হলেই অ্যাপ বন্ধ করে দেয়। ওই ইউটিলিটির exception লিস্টে OpenScreen যোগ করুন, নাহলে অপশনটা বন্ধ রাখুন। কোন অ্যাপ OpenScreen বন্ধ করছে তা বোঝার উপায় দেখুন [FAQ](https://getopenscreen.com/docs/faq#why-does-openscreen-quit-on-macos-when-i-choose-what-to-record) পেজে।
 
 ### Windows
 
-**রেকমেন্ডেড — Microsoft Store**
+**রেকমেন্ডেড: Microsoft Store**
 
 [Microsoft Store থেকে OpenScreen ইনস্টল করুন](https://apps.microsoft.com/detail/9MXQ1HQJL5G5), অথবা টার্মিনাল থেকে:
 
@@ -140,23 +140,23 @@ brew install --cask openscreen
 winget install --source msstore OpenScreen
 ```
 
-সার্টিফিকেশনের সময় Microsoft নিজেই Store প্যাকেজ সাইন করে দেয়, তাই কোনো সিকিউরিটি ওয়ার্নিং ছাড়াই ইনস্টল হয় এবং নিজে নিজেই আপডেট হয়।
+সার্টিফিকেশনের সময় Microsoft নিজেই প্যাকেজটা সাইন করে দেয়। তাই কোনো সিকিউরিটি ওয়ার্নিং ছাড়াই ইনস্টল হয় এবং নিজেই আপডেট হয়।
 
-**বিকল্প — standalone installer**
+**বিকল্প: standalone installer**
 
-[Releases page](https://github.com/getopenscreen/openscreen/releases) থেকে `.exe` ডাউনলোড করুন। x64 (`Openscreen.Setup.<version>-x64.exe`) এবং ARM64 (`Openscreen.Setup.<version>-arm64.exe`)—দুটোরই ইনস্টলার আছে; ARM64 ডিভাইসে x64 বিল্ড এমুলেশনে চলে এবং রেকর্ডিং ধীর হয়, তাই অবশ্যই ARM64 বিল্ড নিন। Microsoft Store ব্যবহার করতে না পারলে—যেমন Windows LTSC, অফিশিয়াল লক করা পিসি, অফলাইন ইনস্টল বা পুরোনো কোনো ভার্সন লাগলে—এই পদ্ধতি ব্যবহার করুন।
+[Releases page](https://github.com/getopenscreen/openscreen/releases) থেকে `.exe` ডাউনলোড করুন। x64 (`Openscreen.Setup.<version>-x64.exe`) এবং ARM64 (`Openscreen.Setup.<version>-arm64.exe`) দুটোই আছে। ARM64 পিসিতে x64 বিল্ড এমুলেশনে চলে এবং রেকর্ড ধীর হয়, তাই ARM64 বিল্ডই নিন। Microsoft Store ব্যবহার করতে না পারলে (যেমন Windows LTSC, অফিসের লক করা পিসি, অফলাইন ইনস্টল বা নির্দিষ্ট পুরোনো ভার্সন লাগলে) এই `.exe` নিন।
 
 > [!NOTE]
-> `.exe` ফাইলটি code-signed নয়, তাই Windows SmartScreen **"Windows protected your PC"** ও অজানা পাবলিশারের ওয়ার্নিং দেখাতে পারে। এগিয়ে যেতে **More info** → **Run anyway** ক্লিক করুন।
+> `.exe` ফাইলটি code-signed নয়, তাই Windows SmartScreen **"Windows protected your PC"** ও অজানা পাবলিশারের ওয়ার্নিং দেখায়। এগোতে **More info** → **Run anyway** ক্লিক করুন।
 >
-> এর মানে এই নয় যে ফাইলে সমস্যা আছে: unsigned ইনস্টলারের ক্ষেত্রে প্রতি নতুন ফাইলের জন্য SmartScreen-এর ট্রাস্ট আলাদাভাবে তৈরি হয়। এখানে সিগনেচার ভেরিফাই করার অপশন নেই। ভেরিফাইড ইনস্টল চাইলে উপরের Store বিল্ড ব্যবহার করুন; আর `.exe` ব্যবহার করলে শুধু এখানে লিংক করা অফিশিয়াল Releases পেজ থেকেই ডাউনলোড করুন।
+> এর মানে ফাইলে সমস্যা আছে এমন নয়: unsigned ইনস্টলারের প্রতিটা নতুন বিল্ডের জন্য SmartScreen ট্রাস্ট নতুন করে তৈরি হয়। এখানে সিগনেচার চেক করার অপশন নেই। ভেরিফাইড বিল্ড চাইলে উপরের Store ভার্সন নিন; আর `.exe` নিলে শুধু এখানে লিংক করা অফিশিয়াল Releases পেজ থেকেই নামান।
 
 > [!NOTE]
-> **Windows 10-এ OpenScreen 2.0.0-এর রেকর্ডিং বারে ক্লিক করা যাচ্ছে না?** `setx OPENSCREEN_DISABLE_CONTENT_PROTECTION 1` চালিয়ে tray আইকন থেকে OpenScreen কুইট করুন, তারপর আবার চালু করুন। এতে বারটি আপনার রেকর্ডিংয়ে দেখা যেতে পারে। ফিক্স আসার পর এটি আগের অবস্থায় ফেরানোর উপায় দেখুন [FAQ](https://getopenscreen.com/docs/faq#why-cant-i-click-the-recording-bar-on-windows-10) পেজে।
+> **Windows 10-এ OpenScreen 2.0.0-এর রেকর্ডিং বারে ক্লিক করা যাচ্ছে না?** `setx OPENSCREEN_DISABLE_CONTENT_PROTECTION 1` চালিয়ে tray আইকন থেকে OpenScreen বন্ধ করুন, তারপর আবার চালু করুন। এতে বারটি রেকর্ডিংয়ে দেখা যেতে পারে। ফিক্স এলে আগের অবস্থায় ফেরানোর উপায় দেখুন [FAQ](https://getopenscreen.com/docs/faq#why-cant-i-click-the-recording-bar-on-windows-10) পেজে।
 
 ### Linux
 
-প্রতিটি ভার্সনের জন্য [Releases page](https://github.com/getopenscreen/openscreen/releases)-এ চারটি প্যাকেজ দেওয়া হয়। আপনার ডিস্ট্রো অনুযায়ী বেছে নিন:
+প্রতিটি ভার্সনের জন্য [Releases page](https://github.com/getopenscreen/openscreen/releases)-এ চারটি প্যাকেজ থাকে। আপনার ডিস্ট্রো অনুযায়ী বেছে নিন:
 
 **Debian / Ubuntu / Pop!_OS (`.deb`)**
 ```bash
@@ -209,9 +209,9 @@ NixOS সিস্টেম কনফিগের জন্য (flake):
 
 Home Manager-এ একই `programs.openscreen.enable = true;` দিয়ে `openscreen.homeManagerModules.default` ব্যবহার করুন।
 
-আপনার ডেস্কটপ এনভায়রনমেন্ট অনুযায়ী স্ক্রিন রেকর্ডিংয়ের পারমিশন দিতে হতে পারে।
+আপনার ডেস্কটপ এনভায়রনমেন্ট অনুযায়ী স্ক্রিন রেকর্ডিং পারমিশন দিতে হতে পারে।
 
-**Sandbox error:** AppImage যদি "sandbox" এরর দেখিয়ে চালু না হয়, তাহলে `--no-sandbox` দিয়ে চালান:
+**Sandbox error:** AppImage যদি "sandbox" এরর দেখিয়ে না খোলে, তবে `--no-sandbox` দিয়ে চালান:
 ```bash
 ./Openscreen-Linux-*.AppImage --no-sandbox
 ```
@@ -219,40 +219,40 @@ Home Manager-এ একই `programs.openscreen.enable = true;` দিয়ে `op
 <a id="platform-differences"></a>
 ### প্ল্যাটফর্মের পার্থক্য
 
-এডিটর ও এক্সপোর্টের সবকিছু macOS, Windows এবং Linux—তিনটিতেই এক: জুম, ব্যাকগ্রাউন্ড, motion blur, crop/trim/speed, blur region, অ্যানোটেশন, auto-captions, AI editing, প্রজেক্ট, এক্সপোর্ট এবং সব ভাষা। তিনটি প্ল্যাটফর্মই এখন native capture pipeline দিয়ে রেকর্ড করে; বাকি পার্থক্যগুলো আগের চেয়ে অনেক কম:
+এডিটর ও এক্সপোর্টের সব ফিচার macOS, Windows ও Linux-এ এক: জুম, ব্যাকগ্রাউন্ড, motion blur, crop/trim/speed, blur region, অ্যানোটেশন, auto-captions, AI editing, প্রজেক্ট, এক্সপোর্ট এবং সব ভাষা। তিনটাই এখন native capture pipeline দিয়ে রেকর্ড করে; পার্থক্য বলতে অল্প কয়েকটাই:
 
-- **Native recording**: macOS (ScreenCaptureKit), Windows (Windows Graphics Capture) এবং Linux (ScreenCast portal-এর মাধ্যমে PipeWire, অথবা portal ছাড়া X11 ডেস্কটপে সরাসরি X11 ক্যাপচার)—সবগুলোই উন্নত মান ও পরিষ্কার উইন্ডো-লেভেল ক্যাপচারের জন্য native pipeline ব্যবহার করে। Linux-এ helper পাওয়া না গেলে browser pipeline অটোমেটিক fallback হিসেবে থাকে।
-- **Custom cursors**: macOS ও Windows-এ আসল কার্সরের shape, type ও click ক্যাপচার হয়। X11-এ helper-টি `/dev/input`-এ অ্যাক্সেস ছাড়াই XFixes দিয়ে কার্সর শেপ এবং XInput2 দিয়ে মাউস বাটন ক্যাপচার করে। Wayland-এও portal-এর মাধ্যমে পজিশন ও শেপ পাওয়া যায়, তাই এডিটেবল কার্সর ওভারলে সেখানেও কাজ করে। ক্লিক ইফেক্ট Wayland-এও কাজ করে, তবে portal দিয়ে নয়—Wayland মাউস বাটনের জন্য কোনো portal দেয় না, তাই helper-টি `evdev` থেকে লেফট বাটন পড়ে। এর জন্য মাউসে read access দরকার: pointer device-এর udev rule (রেকমেন্ডেড) অথবা `input` গ্রুপ, সেটআপ দেখুন [Mouse clicks on Wayland](https://getopenscreen.com/docs/installation#mouse-clicks-on-wayland) পেজে। এটি ছাড়াও রেকর্ডিং ঠিকভাবে চলবে, শুধু প্রতিটি কার্সর স্যাম্পল সাধারণ move হিসেবে থাকবে।
-- **Webcam**: প্রতিটি প্ল্যাটফর্ম স্ক্রিন রেকর্ডিংয়ের পাশে ওয়েবক্যামকে আলাদা ফাইল হিসেবে সেভ করে। Windows রেকর্ডিং helper-এ native ভাবে ক্যাপচার করে; macOS ও Linux অ্যাপের ভেতর থেকেই রেকর্ড করে। তিনটিতেই এটি picture-in-picture ওভারলে হিসেবে কাজ করে।
-- **System audio** সাপোর্ট OS অনুযায়ী কিছুটা ভিন্ন:
+- **Native recording**: macOS (ScreenCaptureKit), Windows (Windows Graphics Capture) আর Linux (ScreenCast portal-এর মাধ্যমে PipeWire, অথবা portal ছাড়া X11 ডেস্কটপে সরাসরি X11 ক্যাপচার) ভালো কোয়ালিটি ও পরিষ্কার উইন্ডো ক্যাপচারের জন্য native pipeline ব্যবহার করে। Linux-এ helper না পেলে browser pipeline অটোমেটিক fallback হিসেবে চলে।
+- **Custom cursors**: macOS ও Windows-এ আসল কার্সরের shape, type ও click ক্যাপচার হয়। X11-এ helper-টি `/dev/input` অ্যাক্সেস ছাড়াই XFixes দিয়ে শেপ ও XInput2 দিয়ে মাউস বাটন ধরে। Wayland-এও portal দিয়ে পজিশন ও শেপ পাওয়া যায়, তাই এডিটেবল কার্সর ওভারলে সেখানেও কাজ করে। ক্লিক ইফেক্টও চলে, তবে portal দিয়ে নয় (Wayland মাউস বাটনের কোনো portal দেয় না)। তাই helper-টি `evdev` থেকে লেফট বাটন পড়ে, যার জন্য মাউসে read access দরকার: pointer device-এর udev rule (ভালো উপায়) অথবা `input` গ্রুপ। সেটআপ দেখুন [Mouse clicks on Wayland](https://getopenscreen.com/docs/installation#mouse-clicks-on-wayland) পেজে। এটা না থাকলেও রেকর্ডিং হবে, শুধু কার্সর স্যাম্পলগুলো সাধারণ move হিসেবে থাকবে।
+- **Webcam**: সব প্ল্যাটফর্মেই স্ক্রিন রেকর্ডিংয়ের পাশে ওয়েবক্যাম আলাদা ফাইল হিসেবে সেভ হয়। Windows রেকর্ডিং helper-এ native ভাবে ক্যাপচার করে; macOS ও Linux অ্যাপের ভেতরেই রেকর্ড করে। তিনটাতেই picture-in-picture ওভারলে হিসেবে কাজ করে।
+- **System audio** সাপোর্ট OS ভেদে আলাদা:
   - **macOS**: সমর্থিত সব ভার্সনেই কাজ করে। macOS 14.2+ এ অডিও ক্যাপচারের পারমিশন চাইবে।
-  - **Windows**: আলাদা সেটআপ ছাড়াই সরাসরি কাজ করে।
-  - **Linux**: PipeWire লাগে (Ubuntu 22.04+, Fedora 34+ এ ডিফল্টভাবে থাকে)। পুরোনো PulseAudio-only সেটআপে সিস্টেম অডিও নাও আসতে পারে (মাইক্রোফোন কাজ করবে)।
+  - **Windows**: কোনো আলাদা সেটআপ ছাড়াই কাজ করে।
+  - **Linux**: PipeWire লাগে (Ubuntu 22.04+, Fedora 34+ এ ডিফল্ট)। পুরোনো PulseAudio-only সেটআপে সিস্টেম অডিও নাও আসতে পারে (মাইক কাজ করবে)।
 
-## অফিশিয়াল লিংকসমূহ
+## অফিশিয়াল লিংক
 
-এই রিপোজিটরিটি OpenScreen-এর কমিউনিটি-পরিচালিত ধারাবাহিক সংস্করণ।
+এটি OpenScreen-এর কমিউনিটি-চালিত বর্তমান রিপোজিটরি।
 
-অফিশিয়াল / বিশ্বস্ত লিংক:
+অফিশিয়াল ও বিশ্বস্ত লিংক:
 
-* কমিউনিটি সংস্করণ: https://github.com/getopenscreen/openscreen
+* কমিউনিটি রিপোজিটরি: https://github.com/getopenscreen/openscreen
 * অফিশিয়াল ওয়েবসাইট: https://getopenscreen.com
 * Microsoft Store: https://apps.microsoft.com/detail/9MXQ1HQJL5G5
 * Homebrew: `brew install --cask openscreen`
-* মূল আর্কাইভ করা রিপোজিটরি: https://github.com/siddharthvaddem/openscreen (v1.5.0-এ থেমে গেছে, একইভাবে এর `siddharthvaddem/openscreen` Homebrew tap-ও)
+* আগের আর্কাইভ করা রিপোজিটরি: https://github.com/siddharthvaddem/openscreen (v1.5.0-এ থেমে গেছে, একইভাবে এর `siddharthvaddem/openscreen` Homebrew tap-ও)
 
-নিরাপত্তার জন্য OpenScreen শুধু এই রিপোজিটরি থেকে লিংক করা অফিশিয়াল GitHub Releases, উপরের Microsoft Store লিস্টিং অথবা অফিশিয়াল Homebrew cask থেকেই ইনস্টল করুন। এখানে স্পষ্টভাবে উল্লেখ নেই এমন কোনো GitHub ফর্ক বা থার্ড-পার্টি ওয়েবসাইট এই প্রজেক্টের সাথে যুক্ত নয়। `getopenscreen/tap` নামে কোনো Homebrew tap নেই।
+নিরাপত্তার জন্য OpenScreen শুধু এখানে দেওয়া অফিশিয়াল GitHub Releases, উপরের Microsoft Store পেজ বা অফিশিয়াল Homebrew cask থেকেই ইনস্টল করুন। স্পষ্টভাবে উল্লেখ নেই এমন কোনো GitHub ফর্ক বা থার্ড-পার্টি সাইট এই প্রজেক্টের সাথে যুক্ত নয়। `getopenscreen/tap` নামে কোনো Homebrew tap নেই।
 
 ## কমিউনিটি
 
-OpenScreen কমিউনিটি-চালিত একটি প্রজেক্ট। সাহায্য লাগলে, বাগ রিপোর্ট করতে চাইলে বা অন্য ইউজার ও কন্ট্রিবিউটরদের সাথে আড্ডা দিতে চাইলে:
+OpenScreen কমিউনিটি-চালিত প্রজেক্ট। সাহায্য লাগলে, বাগ রিপোর্ট করতে বা অন্যদের সাথে কথা বলতে চাইলে:
 
-- 💬 **Discord** — তাৎক্ষণিক সাহায্য, শোকেস ও আলোচনার জন্য [OpenScreen Discord-এ যোগ দিন](https://getopenscreen.com/discord)
+- 💬 **Discord** — সরাসরি সাহায্য, শোকেস ও আড্ডার জন্য [OpenScreen Discord-এ যোগ দিন](https://getopenscreen.com/discord)
 - 🐞 **[GitHub Issues](https://github.com/getopenscreen/openscreen/issues)** — বাগ রিপোর্ট ও ফিচার রিকোয়েস্ট
-- 🗺️ **[Roadmap](../../ROADMAP.md)** — সামনে কী কী আসছে দেখুন
-- ❤️ **প্রজেক্টটি সাপোর্ট করুন** — [GitHub Sponsors](https://github.com/sponsors/EtienneLescot) অথবা [Ko-fi](https://ko-fi.com/etiennelescot)
+- 🗺️ **[Roadmap](../../ROADMAP.md)** — সামনে কী আসছে দেখুন
+- ❤️ **সাপোর্ট করুন** — [GitHub Sponsors](https://github.com/sponsors/EtienneLescot) অথবা [Ko-fi](https://ko-fi.com/etiennelescot)
 
-## কন্ট্রিবিউটরস
+## কন্ট্রিবিউটররা
 
 OpenScreen-এ কন্ট্রিবিউট করা সবাইকে ধন্যবাদ!
 
@@ -264,4 +264,4 @@ Contributor image তৈরি করেছে [contrib.rocks](https://contrib.r
 
 ## লাইসেন্স
 
-এই প্রজেক্টটি [MIT License](../../LICENSE)-এর অধীনে প্রকাশিত। এই সফটওয়্যার ব্যবহার করে আপনি সম্মত হচ্ছেন যে এটি ব্যবহারের ফলে উদ্ভূত কোনো সমস্যা, ক্ষতি বা দাবির জন্য লেখকগণ দায়ী নন।
+এই প্রজেক্টটি [MIT License](../../LICENSE)-এর অধীনে। এই সফটওয়্যার ব্যবহারে কোনো সমস্যা, ক্ষতি বা দাবি তৈরি হলে তার জন্য লেখকরা দায়ী থাকবেন না।
