@@ -4,6 +4,18 @@
 
 # <p align="center">OpenScreen</p>
 
+<p align="center">
+  <strong>English</strong> ·
+  <a href="./docs/i18n/README.bn.md">বাংলা</a> ·
+  <a href="https://getopenscreen.com/fr/">Français</a> ·
+  <a href="https://getopenscreen.com/es/">Español</a> ·
+  <a href="https://getopenscreen.com/de/">Deutsch</a> ·
+  <a href="https://getopenscreen.com/ja/">日本語</a> ·
+  <a href="https://getopenscreen.com/pt-br/">Português (BR)</a> ·
+  <a href="https://getopenscreen.com/zh-cn/">简体中文</a> ·
+  <a href="https://getopenscreen.com/zh-tw/">繁體中文</a>
+</p>
+
 <p align="center"><strong>Make a demo video with one sentence in your AI agent:</strong></p>
 
 ```text
